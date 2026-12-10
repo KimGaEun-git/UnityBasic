@@ -26,5 +26,9 @@ public class Mover : MonoBehaviour
         forward.y = direction.y;
     }
 
+    public void OnEnter()
+    {
+        Debug.Log("Enter키 눌렀지?1");
+    }
 
 }
